@@ -6,11 +6,6 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 public class TestConverter {
-  // In this lab, I will write the tests for you to give you
-  // an example of what they should look like. In the future,
-  // you will be responsible for writing the tests. Update the
-  // Converter class to make these tests pass.
-
   Converter converter;
 
   @BeforeEach
@@ -35,11 +30,6 @@ public class TestConverter {
 
   @Test
   public void test16OuncesToPounds() {
-    // Normally, we would write "1.0000 lb" (singular), but the acceptance
-    // criteria say that you can use "lbs" for everything for now. There
-    // is an add-on for this lab where you update the functions to use "lb"
-    // vs "lbs" appropriately. Update this test if you decide to implement
-    // that add-on.
     assertEquals("1.0000 lbs", converter.toPounds(16));
   }
 
@@ -70,21 +60,12 @@ public class TestConverter {
 
   @Test
   public void test16OuncesToPoundsAndOunces() {
-    // Normally, we would write "1 lb" (singular), but the acceptance
-    // criteria say that you can use "lbs" for everything for now. There
-    // is an add-on for this lab where you update the functions to use "lb"
-    // vs "lbs" appropriately. Update this test if you decide to implement
-    // that add-on.
     assertEquals("1 lbs 0 oz", converter.toPoundsAndOunces(16));
   }
 
   @Test
   public void test24OuncesToPoundsAndOunces() {
-    // Normally, we would write "1 lb" (singular), but the acceptance
-    // criteria say that you can use "lbs" for everything for now. There
-    // is an add-on for this lab where you update the functions to use "lb"
-    // vs "lbs" appropriately. Update this test if you decide to implement
-    // that add-on.
+
     assertEquals("1 lbs 8 oz", converter.toPoundsAndOunces(24));
   }
 
