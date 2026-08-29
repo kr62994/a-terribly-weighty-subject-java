@@ -6,12 +6,20 @@ public class Converter {
 
     public String toPounds(int ounces) {
         double pounds = (double) ounces / OUNCES_PER_POUND;
-        return String.format("%.4f lbs", pounds);
+        String units = "lbs";
+        if (pounds == 1.0) {
+            units = "lb";
+        }
+        return String.format("%.4f %s", pounds, units);
     }
 
     public String toPoundsAndOunces(int ounces) {
         int pounds = ounces / OUNCES_PER_POUND;
         int extraOunces = ounces % OUNCES_PER_POUND;
-        return String.format("%d lbs %d oz", pounds, extraOunces);
+        String units = "lbs";
+        if (pounds == 1) {
+            units = "lb";
+        }
+        return String.format("%d %s %d oz", pounds, units, extraOunces);
     }
 }
