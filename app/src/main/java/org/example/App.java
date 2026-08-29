@@ -1,8 +1,23 @@
 package org.example;
 
+import java.util.Scanner;
+
 public class App {
   public static void main(String[] args) {
-    System.out.println("Write a driver program for the Converter class here!");
-    System.out.println("You can delete these print statements and replace them with your code.");
+      Converter converter = new Converter();
+      Scanner scanner = new Scanner(System.in);
+
+      System.out.println("Welcome to the Ounce Conversion Program!");
+      System.out.println();
+      System.out.print("How many ounces do you have? ");
+      int ounces = scanner.nextInt();
+
+      System.out.println("Thank you! Converting ounces to pounds.");
+      System.out.println();
+
+      System.out.printf("%d oz is equivalent to %s.%n", ounces, converter.toPoundsAndOunces(ounces));
+      System.out.printf("%d oz is equivalent to %s.%n", ounces, converter.toPounds(ounces));
+      System.out.println();
+      System.out.println("Thank you for using the OCP!");
   }
 }
