@@ -22,4 +22,9 @@ public class Converter {
         }
         return String.format("%d %s %d oz", pounds, units, extraOunces);
     }
+
+    public String toOunces(int pounds, int ounces) {
+        int totalOunces = pounds * OUNCES_PER_POUND + ounces;
+        return String.format("%d oz", totalOunces);
+    }
 }

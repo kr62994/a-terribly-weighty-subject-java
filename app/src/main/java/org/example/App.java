@@ -18,6 +18,15 @@ public class App {
       System.out.printf("%d oz is equivalent to %s.%n", ounces, converter.toPoundsAndOunces(ounces));
       System.out.printf("%d oz is equivalent to %s.%n", ounces, converter.toPounds(ounces));
       System.out.println();
+
+      System.out.print("How many pounds do you have? ");
+      int pounds = scanner.nextInt();
+      System.out.print("How many additional ounces do you have? ");
+      int extraOunces = scanner.nextInt();
+
+      System.out.printf("That is %s in total.%n", converter.toOunces(pounds, extraOunces));
+      System.out.println();
+
       System.out.println("Thank you for using the OCP!");
   }
 }
