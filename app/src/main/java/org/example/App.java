@@ -49,6 +49,7 @@ public class App {
               System.out.println("That is not a number! Please enter the " + inputName + ".");
           }
 
+          System.out.println();
 
       }
   }
